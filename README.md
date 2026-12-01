@@ -1,4 +1,4 @@
-# Prince Raj
+# Hi, I'm Prince 👋
 
 **AWS Solutions Architect | AI Systems Architect | Founder @ AvniLabs AI**
 
